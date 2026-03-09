@@ -1,0 +1,2 @@
+# autoexam
+example
